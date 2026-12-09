@@ -1,5 +1,5 @@
 ---
-title: '[!DNL Customer Attributes] Unterstützung der Datenschutz-Grundverordnung'
+title: '[!DNL Customer Attributes] Unterstützung für die Datenschutz-Grundverordnung'
 description: Informationen zur Unterstützung von Kundenattributen für die Datenschutz-Grundverordnung (DSGVO)
 feature: Customer Attributes
 topic: Administration
@@ -7,9 +7,6 @@ role: Admin
 level: Experienced
 exl-id: 02417c0c-6780-4699-9470-f1685c3cd25d
 TQID: 'https://experienceleague.adobe.com/wU6Y5XK5Fs9-w7Jl7THXjturzTVrsB7eh7GdExsS2TQ'
-product_v2:
-  - id: e1971122-7081-4556-9222-8a31bd71800c
-    internal-label: Experience Cloud Services
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
@@ -21,7 +18,7 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 7afb612bf6f14b87a57b7236c226e3f6e9b15380
+source-git-commit: 647b663756d873e11aa27b6e9d6349a24d3bcbde
 workflow-type: tm+mt
 source-wordcount: '409'
 ht-degree: 81%
@@ -36,7 +33,7 @@ Auf dieser Seite wird beschrieben, wie [!DNL Customer Attributes] die Datenschut
 
 Die [Datenschutz-Grundverordnung](https://business.adobe.com/de/privacy/general-data-protection-regulation.html) ist am 25. Mai 2018 in Kraft getreten und bietet allen Personen (betroffenen Personen) innerhalb der Grenzen der Europäischen Union (EU) die Kontrolle über ihre personenbezogenen Daten. Außerdem wird das regulatorische Umfeld für internationale Geschäftsbeziehungen vereinfacht. Dieses Gesetz gilt für alle Unternehmen (Datenverantwortliche), die innerhalb der Grenzen der EU zum Zeitpunkt der Verarbeitung ihrer personenbezogenen Daten Waren oder Dienstleistungen anbieten, das Verhalten von Personen überwachen oder personenbezogene Daten von Personen sammeln, unabhängig davon, wo sich der Geschäftssitz des Datenverantwortlichen befindet.
 
-Adobe CX Enterprise fungiert als Auftragsverarbeiter für personenbezogene Daten, die er im Namen seiner Kunden erhält und speichert. Als Datenverantwortlicher bestimmen Sie die personenbezogenen Daten, die Adobe CX Enterprise in Ihrem Auftrag verarbeitet und speichert.
+Adobe CX Enterprise fungiert als Auftragsverarbeiter für personenbezogene Daten, die es im Namen seiner Kunden erhält und speichert. Als Datenverantwortlicher bestimmen Sie die personenbezogenen Daten, die Adobe CX Enterprise in Ihrem Auftrag verarbeitet und speichert.
 
 In diesem Dokument wird beschrieben, wie [!DNL Customer Attributes] die DSGVO-Datenzugriffs- und -Löschungsrechte der betroffenen Personen mithilfe der Adobe Experience Platform Privacy Service-API und der Benutzeroberfläche von Privacy Service unterstützen.
 
@@ -46,7 +43,7 @@ Weitere Informationen darüber, was die DSGVO für Ihr Unternehmen bedeutet, fin
 
 Um Anfragen zum Zugreifen auf und Löschen von Daten zu [!DNL Customer Attributes] zu stellen, ist Folgendes erforderlich:
 
-1. Sie benötigen:
+1. Identifizieren Sie Folgendes:
 
    * [Organisations-ID](../../administration/organizations.md)
    * Alias-ID der jeweiligen CRS-Datenquelle
