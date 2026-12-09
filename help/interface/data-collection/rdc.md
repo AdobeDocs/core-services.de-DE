@@ -3,9 +3,6 @@ title: Regionale Datenerfassung
 description: Erfahren Sie mehr über die regionale Datenerfassung in CX Enterprise.
 exl-id: 295e9736-2a58-48a8-9968-5dfa33b70d95
 TQID: https://experienceleague.adobe.com/hjHQDRoNOP2e6pKhKHB9DZaII2o8eJVzL5wjRzaMFwM
-product_v2:
-  - id: e1971122-7081-4556-9222-8a31bd71800c
-    internal-label: Experience Cloud Services
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
@@ -20,19 +17,19 @@ topic_v2:
     internal-label: Data collection
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a714343bc3e17145e51fd99f64690e7d69ab4d9d
+source-git-commit: 647b663756d873e11aa27b6e9d6349a24d3bcbde
 workflow-type: tm+mt
 source-wordcount: '399'
 ht-degree: 1%
 ---
 # Regionale Datenerfassung
 
-Adobe CX Enterprise verwendet regionale Datenerfassung (Regional Data Collection, RDC), damit die Interaktionen zwischen Ihren Besucherinnen und Besuchern und Adobe so nah wie möglich bei Ihren Besucherinnen und Besuchern stattfinden. Lokal an einer Edge-Site erfasste Daten werden zur Verarbeitung sicher an eine Core-Site weitergeleitet. Nach der Verarbeitung stehen die Daten für Adobe CX Enterprise-Produkte und -Services zur Verfügung.
+Adobe CX Enterprise verwendet regionale Datenerfassung (Regional Data Collection, RDC), damit die Interaktionen zwischen Ihren Besucherinnen und Besuchern und Adobe so nah wie möglich bei Ihren Besucherinnen und Besuchern stattfinden. Daten, die lokal an einer Edge-Site erfasst werden, werden zur Verarbeitung sicher an eine Core-Site weitergeleitet. Nach der Verarbeitung stehen die Daten für Adobe CX Enterprise-Produkte und -Services zur Verfügung.
 
 Der Workflow für die regionale Datenerfassung bietet mehrere Vorteile:
 
-* **Performance**: Mit RDC stellen Ihre Besucher eine Verbindung zur nächstgelegenen Edge-Site her. Diese Optimierung bietet die schnellste Reaktionszeit, was zu einer genaueren Verfolgung und schnelleren Ladezeiten führt.
-* **Redundanz**: Wenn es zu einer Unterbrechung der Kommunikation zwischen einem Edge-Standort und einem Core-Standort kommt, speichert die Adobe-Infrastruktur die Daten lokal und leitet sie bei der Wiederherstellung der Kommunikation an den Core-Standort weiter. Adobe kann auch Traffic zu anderen Edge-Sites weiterleiten, wenn an einem bestimmten Ort Unterbrechungen auftreten.
+* **Leistung**: Mit RDC stellen Ihre Besucher eine Verbindung zur nächstgelegenen Edge-Site her. Diese Optimierung bietet die schnellste Reaktionszeit, was zu einer genaueren Verfolgung und schnelleren Ladezeiten führt.
+* **Redundanz**: Wenn es eine Unterbrechung der Kommunikation zwischen einer Edge-Site und einer Core-Site gibt, speichert die Adobe-Infrastruktur die Daten lokal und leitet sie bei der Wiederherstellung der Kommunikation an die Core-Site weiter. Adobe kann auch Traffic zu anderen Edge-Sites weiterleiten, wenn an einem bestimmten Ort Unterbrechungen auftreten.
 
 ## Erstanbieter-Datenerfassung
 
@@ -47,9 +44,9 @@ Die Erstanbieter-Datenerfassung verwendet eine CNAME-Implementierung, um Daten �
 | Nur Asien/Pazifik | Mumbai, Singapur, Tokio, Sydney |
 | Nur China* | Peking |
 
-_*Die regionale Datenerfassung für China erfordert das Add-on-Paket „China Performance Optimization“ und gilt nur für Adobe Analytics mithilfe der Datenerfassung von AppMeasurement. Andere CX Enterprise-Services und die Web-SDK-Datenerfassung werden nicht unterstützt. Wenden Sie sich an Ihr Adobe-Account-Team, um mehr über das Add-on-Paket zur Leistungsoptimierung für China zu erfahren._
+_*Für die regionale Datenerfassung für China ist das Add-on-Paket „Leistungsoptimierung für China“ erforderlich. Gilt nur für Adobe Analytics mithilfe der Datenerfassung von AppMeasurement. Andere CX Enterprise-Services und die Web-SDK-Datenerfassung werden nicht unterstützt. Wenden Sie sich an Ihr Adobe-Accountteam, um mehr über das Add-on-Paket zur Leistungsoptimierung für China zu erfahren._
 
-Wenn Sie [Datenerfassung über ein CDN &#x200B;](cdn.md)), benötigen regionsgesperrte RDC-Typen einen First-Party-Ursprung mit einem [kundenverwalteten Zertifikat](customer-managed-cert.md).
+Wenn Sie [die Datenerfassung über ein CDN leiten](cdn.md), erfordern regionsgesperrte RDC-Typen eine First-Party-Herkunft mit einem [kundenverwalteten Zertifikat](customer-managed-cert.md).
 
 ## Datenerfassung durch Dritte
 
@@ -60,6 +57,6 @@ Die Datenerfassung von Drittanbietern verwendet Cookie-Domains, die nicht mit Ih
 | Standard | Oregon, Virginia, Irland, Paris, Mumbai, Singapur, Tokio, Sydney |
 | Standard + China* | Peking*, Oregon, Virginia, Irland, Paris, Mumbai, Singapur, Tokio, Sydney |
 
-_*Erfordert das Zusatzpaket „China Performance Optimization“. Weitere Informationen finden Sie im Abschnitt Erstanbieter-Datenerfassung oben._
+_*Erfordert das Add-on-Paket „China Performance Optimization“. Weitere Informationen finden Sie im Abschnitt Erstanbieter-Datenerfassung weiter oben._
 
-Daten, die über ein CDN an einen [-Ursprung weitergeleitet werden](cdn.md#third-party-origin) verwenden immer den standardmäßigen RDC-Typ.
+Daten, die über ein CDN an einen [Ursprung von Drittanbietern](cdn.md#third-party-origin) weitergeleitet werden, verwenden immer den standardmäßigen RDC-Typ.

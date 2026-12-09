@@ -8,9 +8,6 @@ role: Admin
 level: Experienced
 exl-id: aedad5cb-3282-4a97-8e7e-6d65f7b75ba9
 TQID: 'https://experienceleague.adobe.com/7vFfu0DyoTnsrlrWVApm0LLW4jsC0LoXb55jJ3jdxeY'
-product_v2:
-  - id: e1971122-7081-4556-9222-8a31bd71800c
-    internal-label: Experience Cloud Services
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
@@ -20,7 +17,7 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ecde38a8abc308acc666c6a0cb321c716921d2da
+source-git-commit: 647b663756d873e11aa27b6e9d6349a24d3bcbde
 workflow-type: tm+mt
 source-wordcount: '434'
 ht-degree: 15%
@@ -37,8 +34,8 @@ CX Enterprise führt Anwendungen für jede Phase des Lebenszyklus des Kundenerle
 
 | Funktion | Mögliche Optionen |
 | --- | --- |
-| Orchestrieren der Arbeit mit KI-Agenten | Verwenden Sie [Adobe CX Enterprise Coworker](https://experienceleague.adobe.com/de/docs/cx-enterprise-ai/experience-cloud-ai/coworker/overview), um Kundenerlebnis- und Marketing-Workflows zu automatisieren - mit Agenten, die innerhalb der von Ihnen festgelegten Leitplanken agieren. |
-| Kunden in Echtzeit ansprechen | Vereinheitlichen von Kundendaten und Orchestrieren personalisierter Journey mit [Adobe Real-Time CDP](https://experienceleague.adobe.com/docs/experience-platform/rtcdp/overview.html?lang=de) und [Adobe Journey Optimizer](https://experienceleague.adobe.com/de/docs/journey-optimizer/using/get-started/get-started) und Testen und Personalisieren von Erlebnissen mit [Adobe Target](https://experienceleague.adobe.com/docs/target.html?lang=de). |
+| Orchestrieren der Arbeit mit KI-Agenten | Verwenden Sie [Adobe CX Enterprise Coworker](https://experienceleague.adobe.com/de/docs/cx-enterprise-ai/experience-cloud-ai/coworker/overview), um Kundenerlebnis- und Marketing-Workflows zu automatisieren, wobei die Agenten innerhalb der von Ihnen festgelegten Leitplanken agieren. |
+| Kunden in Echtzeit ansprechen | Vereinheitlichen von Kundendaten und Orchestrieren personalisierter Journey mit [Adobe Real-Time CDP](https://experienceleague.adobe.com/docs/experience-platform/rtcdp/overview.html?lang=de) und [Adobe Journey Optimizer](https://experienceleague.adobe.com/de/docs/journey-optimizer/using/get-started/get-started) sowie Testen und Personalisieren von Erlebnissen mit [Adobe Target](https://experienceleague.adobe.com/docs/target.html?lang=de). |
 | Skaliertes Erstellen und Verwalten von Inhalten | Mit [Adobe GenStudio for Performance Marketing](https://experienceleague.adobe.com/de/docs/genstudio-for-performance-marketing/user-guide/get-started), [Adobe Experience Manager](https://experienceleague.adobe.com/docs/experience-manager-cloud-service.html?lang=de) und [Adobe Workfront](https://experienceleague.adobe.com/de/docs/workfront/using/basics/home/home) Inhalte planen, erstellen und steuern. |
 | Messen und optimieren | Analysieren von Erlebnisdaten programmübergreifend mit [Adobe Analytics](https://experienceleague.adobe.com/docs/analytics.html?lang=de). |
 | Online verkaufen | Ausführen von Digital Commerce mit [Adobe Commerce](https://experienceleague.adobe.com/docs/commerce.html?lang=de). |
@@ -53,9 +50,9 @@ Dieses Handbuch behandelt die gemeinsame Schnittstelle und Verwaltungsebene, die
 
 Über die CX Enterprise-Kopfzeile haben Sie folgende Möglichkeiten:
 
-* [Zugriff](get-started-using-cxe.md#applications) alle CX Enterprise-Programme und -Services
+* [Zugriff](get-started-using-cxe.md#applications) auf alle CX Enterprise-Programme und -Services
 * Suchen Sie im Menü **[!UICONTROL Hilfe]** nach Produktdokumentation, Tutorials und Community-Beiträgen. Lassen Sie sich Ergebnisse in Experience League anzeigen.
-* Globale [Suche](/help/interface/features/search.md) Geschäftsobjekte, die eine globale Suche (nur Experience Platform-Benutzer) im Suchfeld verwenden.
+* Globale [Suche](/help/interface/features/search.md) von Geschäftsobjekten mithilfe einer globalen Suche (nur Experience Platform-Benutzer) im Suchfeld.
 * Zugriff auf [Admin Console](/help/interface/administration/admin-console.md) für die Benutzer- und Produktverwaltung
 * Verwalten der [Einstellungen](features/account-preferences.md) des Kontos (Warnhinweise, Benachrichtigungen und Abonnements)
 
